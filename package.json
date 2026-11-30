@@ -1,0 +1,16 @@
+{
+  "name": "@grunersoftware/playwright-reporter-diff-anything",
+  "version": "0.1.0",
+  "description": "Print a Mac command to open the expected and actual PNGs from a Playwright screenshot failure.",
+  "type": "module",
+  "exports": "./reporter.mjs",
+  "files": ["reporter.mjs", "README.md", "LICENSE"],
+  "keywords": ["playwright", "playwright-reporter", "screenshot", "visual-regression"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MartinGryner/playwright-reporter-diff-anything.git"
+  },
+  "publishConfig": { "access": "public" },
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}
